@@ -1,7 +1,7 @@
 {
-  "version": "0.3.0",
-  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.3.0/FubukiDesk.exe",
-  "sha256": "B4957FE15CC2C6736DD68F357DC7366E508ADB70637158D92CED7A61CED854A6",
-  "notes": "New Markets page (indexes, comparison chart, sectors, watchlist), P&L axis on the Portfolio chart, after-hours returns that follow the estimate, and a working Set your plan.",
+  "version": "0.3.1",
+  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.3.1/FubukiDesk.exe",
+  "sha256": "D29C021690EBAC5BD4C8B04104039B27A81B41943AFFD09AA6C29EB6E8793EE2",
+  "notes": "Edit plan moved above the plan boxes, plan checks for mix-ups, and a Watchlist section under Positions.",
   "released": "2026-12-07"
 }
