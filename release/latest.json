@@ -1,7 +1,7 @@
 {
-  "version": "0.3.1",
-  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.3.1/FubukiDesk.exe",
-  "sha256": "D29C021690EBAC5BD4C8B04104039B27A81B41943AFFD09AA6C29EB6E8793EE2",
-  "notes": "Edit plan moved above the plan boxes, plan checks for mix-ups, and a Watchlist section under Positions.",
+  "version": "0.3.2",
+  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.3.2/FubukiDesk.exe",
+  "sha256": "0548A8D5A615A39C286EA40255277043F3A06FE355815BA45C77CB2C882E76E9",
+  "notes": "Pick your plan's deadline day and time from buttons and a list: no typing.",
   "released": "2026-12-07"
 }
