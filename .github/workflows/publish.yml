@@ -1,0 +1,25 @@
+name: Publish release
+# tools/release.sh (in the private source repo) pushes release/FubukiDesk.exe + release/latest.json here.
+# This checks the exe matches the checksum in latest.json, then creates the GitHub Release vX.Y.Z.
+on:
+  push:
+    branches: [main]
+    paths: ['release/latest.json']
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify and publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          V=$(jq -r .version release/latest.json); TAG="v$V"
+          WANT=$(jq -r .sha256 release/latest.json | tr a-f A-F)
+          HAVE=$(sha256sum release/FubukiDesk.exe | cut -d' ' -f1 | tr a-f A-F)
+          [ "$WANT" = "$HAVE" ] || { echo "Checksum mismatch: $HAVE vs $WANT"; exit 1; }
+          if gh release view "$TAG" >/dev/null 2>&1; then echo "$TAG already published"; exit 0; fi
+          gh release create "$TAG" release/FubukiDesk.exe release/latest.json \
+            --title "Fubuki Desk $V" --notes "$(jq -r .notes release/latest.json)" --latest
