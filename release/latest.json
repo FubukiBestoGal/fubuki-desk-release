@@ -1,7 +1,7 @@
 {
-  "version": "0.1.0",
-  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.1.0/FubukiDesk.exe",
-  "sha256": "573037015FF30903C47BEA6D381B32F9796C897C826BF727230B4B98770DEAA0",
-  "notes": "First release: Portfolio home, charts with indicators, options chain with Greeks, orders. View-only. Installs itself and updates with one click.",
+  "version": "0.1.1",
+  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.1.1/FubukiDesk.exe",
+  "sha256": "96D3B6A7F48FDA91808563BA59B58C8CF7809497DAA718B34F3CEA24EA6AF221",
+  "notes": "Inbox now shows your newest trades first, and sells read \"Sold 1\" instead of \"Sold -1\".",
   "released": "2026-12-07"
 }
