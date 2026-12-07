@@ -1,7 +1,7 @@
 {
-  "version": "0.3.3",
-  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.3.3/FubukiDesk.exe",
-  "sha256": "2E43D3580525EA17B3AF2CA9E3464B5A9C1F159C73EC55D58D2E1387D0206FEE",
-  "notes": "What-if dates now step through 8:45 AM, 2:45 PM and 8:45 PM each trading day; inbox tags read Open and Close; Actions moved above Risk.",
+  "version": "0.3.4",
+  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.3.4/FubukiDesk.exe",
+  "sha256": "89518FA521C33ACF1E80B5ABD37CB607113AEAF47CB097935AA48A815A324471",
+  "notes": "What-if slider now has your deadline as a stop and starts there; chart's top label no longer cut off.",
   "released": "2026-12-07"
 }
