@@ -1,7 +1,7 @@
 {
-  "version": "0.2.1",
-  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.2.1/FubukiDesk.exe",
-  "sha256": "F2A9F68E81D2C79850052777D0522461625CCC0A45B6D43BE56F6F907C9E41DA",
-  "notes": "Fix: the \"Updated\" note no longer shows an \"Update now\" button.",
+  "version": "0.2.2",
+  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.2.2/FubukiDesk.exe",
+  "sha256": "75A63500A6E1A3C5EE6BD9723F12E35EED9D06A1EAB4FAA80321645CE4B61A2C",
+  "notes": "Fixed after-hours prices in the position panel (the all-red grid), and the what-if price now shows under the blue dot.",
   "released": "2026-12-07"
 }
