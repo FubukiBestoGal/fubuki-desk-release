@@ -1,7 +1,7 @@
 {
-  "version": "0.1.1",
-  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.1.1/FubukiDesk.exe",
-  "sha256": "96D3B6A7F48FDA91808563BA59B58C8CF7809497DAA718B34F3CEA24EA6AF221",
-  "notes": "Inbox now shows your newest trades first, and sells read \"Sold 1\" instead of \"Sold -1\".",
+  "version": "0.2.0",
+  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.2.0/FubukiDesk.exe",
+  "sha256": "B71CFFEB53870C56BB2ED2D2DB47F0BFBB787F75B8BFD5A8FF7DBD667D7F8F87",
+  "notes": "Click a position to open its panel: price potential by date, what-if chart, risk from the live Greeks, warnings, journal, dry-run trade checks and loud exit alarms.",
   "released": "2026-12-07"
 }
