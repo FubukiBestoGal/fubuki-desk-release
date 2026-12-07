@@ -1,7 +1,7 @@
 {
-  "version": "0.3.4",
-  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.3.4/FubukiDesk.exe",
-  "sha256": "89518FA521C33ACF1E80B5ABD37CB607113AEAF47CB097935AA48A815A324471",
-  "notes": "What-if slider now has your deadline as a stop and starts there; chart's top label no longer cut off.",
+  "version": "0.3.5",
+  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.3.5/FubukiDesk.exe",
+  "sha256": "6FFFA317AF20FE41618E8FCC0F98C11BA5AB99E07AF968F8C245418B5817FB3C",
+  "notes": "Plan status bar on each position, a Today column, an alerts bell, and chart polish.",
   "released": "2026-12-07"
 }
