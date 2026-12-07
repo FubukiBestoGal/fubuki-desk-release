@@ -1,7 +1,7 @@
 {
-  "version": "0.2.4",
-  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.2.4/FubukiDesk.exe",
-  "sha256": "B9C29163E6D0E2F82202A3498E28F14A7792B4B87C6095195BC837005D2F40D9",
-  "notes": "After-hours estimate: your account value, today's change and positions now follow the stock's after-hours price, clearly labelled as an estimate.",
+  "version": "0.2.5",
+  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.2.5/FubukiDesk.exe",
+  "sha256": "0542DB5BA7DF90705494995C4EFAA8BBD8786AFF3340045045E3B4C90CDBD1F1",
+  "notes": "Day-start level on the chart, blue-grey after-hours estimate, a compact scrolling Inbox with green buys and red sells, and Journal removed from the position panel.",
   "released": "2026-12-07"
 }
