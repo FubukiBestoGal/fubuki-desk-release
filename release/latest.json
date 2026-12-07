@@ -1,7 +1,7 @@
 {
-  "version": "0.2.0",
-  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.2.0/FubukiDesk.exe",
-  "sha256": "B71CFFEB53870C56BB2ED2D2DB47F0BFBB787F75B8BFD5A8FF7DBD667D7F8F87",
-  "notes": "Click a position to open its panel: price potential by date, what-if chart, risk from the live Greeks, warnings, journal, dry-run trade checks and loud exit alarms.",
+  "version": "0.2.1",
+  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.2.1/FubukiDesk.exe",
+  "sha256": "F2A9F68E81D2C79850052777D0522461625CCC0A45B6D43BE56F6F907C9E41DA",
+  "notes": "Fix: the \"Updated\" note no longer shows an \"Update now\" button.",
   "released": "2026-12-07"
 }
