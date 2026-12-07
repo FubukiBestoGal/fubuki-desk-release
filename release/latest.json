@@ -1,7 +1,7 @@
 {
-  "version": "0.2.3",
-  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.2.3/FubukiDesk.exe",
-  "sha256": "86087C60215E32F8E7ED8945E90DD0869B093A90837E53FF46AF25055E1C661C",
-  "notes": "Simpler position panel: grid removed, buttons renamed (Close, Stop Loss, Price Target, Price Alerts), Roll and Journal buttons removed.",
+  "version": "0.2.4",
+  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.2.4/FubukiDesk.exe",
+  "sha256": "B9C29163E6D0E2F82202A3498E28F14A7792B4B87C6095195BC837005D2F40D9",
+  "notes": "After-hours estimate: your account value, today's change and positions now follow the stock's after-hours price, clearly labelled as an estimate.",
   "released": "2026-12-07"
 }
