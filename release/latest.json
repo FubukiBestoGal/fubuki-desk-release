@@ -1,0 +1,7 @@
+{
+  "version": "0.1.0",
+  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.1.0/FubukiDesk.exe",
+  "sha256": "573037015FF30903C47BEA6D381B32F9796C897C826BF727230B4B98770DEAA0",
+  "notes": "First release: Portfolio home, charts with indicators, options chain with Greeks, orders. View-only. Installs itself and updates with one click.",
+  "released": "2026-12-07"
+}
