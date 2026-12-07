@@ -1,7 +1,7 @@
 {
-  "version": "0.2.2",
-  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.2.2/FubukiDesk.exe",
-  "sha256": "75A63500A6E1A3C5EE6BD9723F12E35EED9D06A1EAB4FAA80321645CE4B61A2C",
-  "notes": "Fixed after-hours prices in the position panel (the all-red grid), and the what-if price now shows under the blue dot.",
+  "version": "0.2.3",
+  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.2.3/FubukiDesk.exe",
+  "sha256": "86087C60215E32F8E7ED8945E90DD0869B093A90837E53FF46AF25055E1C661C",
+  "notes": "Simpler position panel: grid removed, buttons renamed (Close, Stop Loss, Price Target, Price Alerts), Roll and Journal buttons removed.",
   "released": "2026-12-07"
 }
