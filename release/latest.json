@@ -1,7 +1,7 @@
 {
-  "version": "0.2.5",
-  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.2.5/FubukiDesk.exe",
-  "sha256": "0542DB5BA7DF90705494995C4EFAA8BBD8786AFF3340045045E3B4C90CDBD1F1",
-  "notes": "Day-start level on the chart, blue-grey after-hours estimate, a compact scrolling Inbox with green buys and red sells, and Journal removed from the position panel.",
+  "version": "0.3.0",
+  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.3.0/FubukiDesk.exe",
+  "sha256": "B4957FE15CC2C6736DD68F357DC7366E508ADB70637158D92CED7A61CED854A6",
+  "notes": "New Markets page (indexes, comparison chart, sectors, watchlist), P&L axis on the Portfolio chart, after-hours returns that follow the estimate, and a working Set your plan.",
   "released": "2026-12-07"
 }
