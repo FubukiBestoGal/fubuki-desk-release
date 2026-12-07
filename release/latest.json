@@ -1,7 +1,7 @@
 {
-  "version": "0.3.2",
-  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.3.2/FubukiDesk.exe",
-  "sha256": "0548A8D5A615A39C286EA40255277043F3A06FE355815BA45C77CB2C882E76E9",
-  "notes": "Pick your plan's deadline day and time from buttons and a list: no typing.",
+  "version": "0.3.3",
+  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.3.3/FubukiDesk.exe",
+  "sha256": "2E43D3580525EA17B3AF2CA9E3464B5A9C1F159C73EC55D58D2E1387D0206FEE",
+  "notes": "What-if dates now step through 8:45 AM, 2:45 PM and 8:45 PM each trading day; inbox tags read Open and Close; Actions moved above Risk.",
   "released": "2026-12-07"
 }
