@@ -1,7 +1,7 @@
 {
-  "version": "0.6.0",
-  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.6.0/FubukiDesk.exe",
-  "sha256": "E6F07FCF7E72685E426D8ED3B37CDC98D85B29110CD3ED3A16F44E06242F631B",
-  "notes": "Price Target now sells for real: arm it, and when the stock trades at your target the desk sends a limit sell at the mid. Turn on Settings > Live orders to let it send; off means alarm only.",
+  "version": "0.6.1",
+  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.6.1/FubukiDesk.exe",
+  "sha256": "50C2A2ECF8AE64C3E81189E6FFC37C31BAB066A1B8522B7300878E4D2AE7BA1F",
+  "notes": "Options picker now highlights strikes you can afford and flags ones priced under fair right now, with a new Best price sort.",
   "released": "2026-12-08"
 }
