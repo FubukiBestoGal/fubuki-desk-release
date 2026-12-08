@@ -1,7 +1,7 @@
 {
-  "version": "0.3.11",
-  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.3.11/FubukiDesk.exe",
-  "sha256": "816ED7EF120E8E99A748F43899CE92491C2A9EB594EEE05779119F0CBDD062DB",
-  "notes": "Late-evening moves now show as candles on ticker charts instead of a floating dash.",
+  "version": "0.4.0",
+  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.4.0/FubukiDesk.exe",
+  "sha256": "91B9556B7BB42F1D94C92F5092B0072163CAF50AF02236F521FC93C0FE8C9C83",
+  "notes": "Strike picker with target & deadline, save plan from Options, IV rank, daily close recap, price alerts on any ticker, session clock, and once-a-minute checks overnight.",
   "released": "2026-12-07"
 }
