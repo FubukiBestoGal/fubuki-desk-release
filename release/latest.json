@@ -1,7 +1,7 @@
 {
-  "version": "0.4.1",
-  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.4.1/FubukiDesk.exe",
-  "sha256": "CAB440AA8CB491BBCCC94B5275B104264CAA37DE32192C0D6BA997D20D1C0F54",
-  "notes": "News engine with instant breaking-news alerts (add a free Finnhub key in Settings), plus a Coming up calendar on Markets: Fed decisions, earnings, your expiries and deadlines.",
+  "version": "0.4.2",
+  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.4.2/FubukiDesk.exe",
+  "sha256": "796CF2FFD1063BA9E05F3019B14249BBFB5F675E6BE0F34ECF4D56C504AA5E19",
+  "notes": "Breaking-news alerts now catch big news for any stock, all year: halts, guidance changes, mergers, CEO exits, SEC and FDA decisions, downgrades, the Fed, tariffs and more, while filtering out opinion pieces.",
   "released": "2026-12-08"
 }
