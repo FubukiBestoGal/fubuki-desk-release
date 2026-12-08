@@ -1,7 +1,7 @@
 {
-  "version": "0.5.2",
-  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.5.2/FubukiDesk.exe",
-  "sha256": "4BF6601C92E2F2BB1CBA27473B17279D9146D48A56E65965FE8877FCB38C05DF",
-  "notes": "The Portfolio chart's account line now continues across days: yesterday, last night's estimate and today in one line.",
+  "version": "0.6.0",
+  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.6.0/FubukiDesk.exe",
+  "sha256": "E6F07FCF7E72685E426D8ED3B37CDC98D85B29110CD3ED3A16F44E06242F631B",
+  "notes": "Price Target now sells for real: arm it, and when the stock trades at your target the desk sends a limit sell at the mid. Turn on Settings > Live orders to let it send; off means alarm only.",
   "released": "2026-12-08"
 }
