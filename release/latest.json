@@ -1,7 +1,7 @@
 {
-  "version": "0.3.10",
-  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.3.10/FubukiDesk.exe",
-  "sha256": "A62382EE3CDA0FBE1402E5321AC109326FCB5D648C661E2274122B8D5E16EE29",
-  "notes": "Charts now include Public's overnight session, and Today's close uses the official 4:00 PM close.",
+  "version": "0.3.11",
+  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.3.11/FubukiDesk.exe",
+  "sha256": "816ED7EF120E8E99A748F43899CE92491C2A9EB594EEE05779119F0CBDD062DB",
+  "notes": "Late-evening moves now show as candles on ticker charts instead of a floating dash.",
   "released": "2026-12-07"
 }
