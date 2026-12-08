@@ -1,7 +1,7 @@
 {
-  "version": "0.7.4",
-  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.7.4/FubukiDesk.exe",
-  "sha256": "583F73F1CE96527E3AD027DB2019264BADF43D5B66337494AD0E5942E732A57E",
-  "notes": "1D chart no longer shows empty space at the start or a straight line across the overnight gap.",
+  "version": "0.7.5",
+  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.7.5/FubukiDesk.exe",
+  "sha256": "E3CE179ED55A671BB83A3AF4289F0DA3F33E3FAB32C202383F95319C300AD960",
+  "notes": "Portfolio chart no longer lets you drag into empty space past the first or last point.",
   "released": "2026-12-08"
 }
