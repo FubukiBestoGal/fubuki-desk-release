@@ -1,7 +1,7 @@
 {
-  "version": "0.4.2",
-  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.4.2/FubukiDesk.exe",
-  "sha256": "796CF2FFD1063BA9E05F3019B14249BBFB5F675E6BE0F34ECF4D56C504AA5E19",
-  "notes": "Breaking-news alerts now catch big news for any stock, all year: halts, guidance changes, mergers, CEO exits, SEC and FDA decisions, downgrades, the Fed, tariffs and more, while filtering out opinion pieces.",
+  "version": "0.5.0",
+  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.5.0/FubukiDesk.exe",
+  "sha256": "3B2F5AE6C9FE77146644FA8E39FC1874F9A9EFC595F60FEAC23A2E1E1FB8A3C8",
+  "notes": "Ticker tape on Portfolio: prices, your positions and news scroll under the header. Breaking news shows in red; click it for the full story.",
   "released": "2026-12-08"
 }
