@@ -1,7 +1,7 @@
 {
-  "version": "0.7.1",
-  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.7.1/FubukiDesk.exe",
-  "sha256": "AF51BCDD7C94D700723C1704A381F102B1D476869A8D68F8FE5DFBC94A437CD6",
-  "notes": "The desk now uses the full width of big screens, with taller charts on tall windows.",
+  "version": "0.7.2",
+  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.7.2/FubukiDesk.exe",
+  "sha256": "24D8468435F12210C42B2550FA125D94CBA7368D0158A910E511B0A997CA5588",
+  "notes": "Portfolio chart now has 1W, 1M, 3M and All: your account's growth since it opened, rebuilt from your trade history.",
   "released": "2026-12-08"
 }
