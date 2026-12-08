@@ -1,7 +1,7 @@
 {
-  "version": "0.5.1",
-  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.5.1/FubukiDesk.exe",
-  "sha256": "F941DA9ABB2F9120B2DEDADB60D59017BA5193D025B260FA9113DFA2C8ABDF65",
-  "notes": "Fixes the missing line on the Portfolio chart after the desk was left open overnight.",
+  "version": "0.5.2",
+  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.5.2/FubukiDesk.exe",
+  "sha256": "4BF6601C92E2F2BB1CBA27473B17279D9146D48A56E65965FE8877FCB38C05DF",
+  "notes": "The Portfolio chart's account line now continues across days: yesterday, last night's estimate and today in one line.",
   "released": "2026-12-08"
 }
