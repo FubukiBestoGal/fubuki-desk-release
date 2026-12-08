@@ -1,7 +1,7 @@
 {
-  "version": "0.8.3",
-  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.8.3/FubukiDesk.exe",
-  "sha256": "8D8EFE07F768FA57A1F4F9E2346FE8C5929A5703AC38D66B0F74D5EB4EB4FB92",
-  "notes": "Position panel: spread note shows per-share and total cost of selling at the bid.",
+  "version": "0.8.4",
+  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.8.4/FubukiDesk.exe",
+  "sha256": "9B8DF5C8DDD2420C2FA5151F66B9A67B8BD10848C0C46AC1D01CA7D4A19272EE",
+  "notes": "Alarms: fixed freeze/crash when an alert fires; Dismiss works first click; Esc stops sound; softer chime with Bell/Marimba options in Settings.",
   "released": "2026-12-08"
 }
