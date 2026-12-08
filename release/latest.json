@@ -1,7 +1,7 @@
 {
-  "version": "0.6.3",
-  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.6.3/FubukiDesk.exe",
-  "sha256": "BD48793C5B7039DAAC8233EB048E489DD0A41A32BE611F011F8E7356D4CD3109",
-  "notes": "Portfolio chart now keeps your zoom and position between live updates, with a Reset view button.",
+  "version": "0.7.0",
+  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.7.0/FubukiDesk.exe",
+  "sha256": "4E4C6947BFF4474FC74DD321A6ED676081CC1E2445F4535C904349EFD1A62209",
+  "notes": "New simple ticker view with event dots and news, Portfolio filter tabs and pending orders, watchlist logos, market caps and groups.",
   "released": "2026-12-08"
 }
