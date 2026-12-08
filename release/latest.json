@@ -1,7 +1,7 @@
 {
-  "version": "0.8.0",
-  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.8.0/FubukiDesk.exe",
-  "sha256": "198556CDD808C9CA99213926DD7281985351A204D8AEACE0BED665D94CF01DFD",
-  "notes": "New advanced chart (design A): hollow candles, one-line values above the chart, RSI and MACD side by side.",
+  "version": "0.8.1",
+  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.8.1/FubukiDesk.exe",
+  "sha256": "6A9389FA7D8AEA51C23337539D24A235656FE6E7D738CF5C35C75666D1A34C52",
+  "notes": "Advanced chart now uses design B: Public-style sidebar with values and Manage indicators, filled candles and a shaded Bollinger band.",
   "released": "2026-12-08"
 }
