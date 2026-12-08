@@ -1,7 +1,7 @@
 {
-  "version": "0.7.2",
-  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.7.2/FubukiDesk.exe",
-  "sha256": "24D8468435F12210C42B2550FA125D94CBA7368D0158A910E511B0A997CA5588",
-  "notes": "Portfolio chart now has 1W, 1M, 3M and All: your account's growth since it opened, rebuilt from your trade history.",
+  "version": "0.7.3",
+  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.7.3/FubukiDesk.exe",
+  "sha256": "183CAEC63A8B5FC6FAD14FBDCDEA3BF0C20A899DBF169A47860665C97C7F46EB",
+  "notes": "1D chart now shows yesterday's session too, rebuilt from your trades and real option prices, and the page uses more of your screen.",
   "released": "2026-12-08"
 }
