@@ -1,7 +1,7 @@
 {
-  "version": "0.6.1",
-  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.6.1/FubukiDesk.exe",
-  "sha256": "50C2A2ECF8AE64C3E81189E6FFC37C31BAB066A1B8522B7300878E4D2AE7BA1F",
-  "notes": "Options picker now highlights strikes you can afford and flags ones priced under fair right now, with a new Best price sort.",
+  "version": "0.6.2",
+  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.6.2/FubukiDesk.exe",
+  "sha256": "C23B0F8711F557E7E31029E1F4DA699553B7C439F83190F98B1841FB98C627B3",
+  "notes": "Options picker now highlights only the best deals you can afford: at least 4% under fair, tight spread, three at most.",
   "released": "2026-12-08"
 }
