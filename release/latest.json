@@ -1,7 +1,7 @@
 {
-  "version": "0.8.4",
-  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.8.4/FubukiDesk.exe",
-  "sha256": "9B8DF5C8DDD2420C2FA5151F66B9A67B8BD10848C0C46AC1D01CA7D4A19272EE",
-  "notes": "Alarms: fixed freeze/crash when an alert fires; Dismiss works first click; Esc stops sound; softer chime with Bell/Marimba options in Settings.",
+  "version": "0.8.5",
+  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.8.5/FubukiDesk.exe",
+  "sha256": "1F47394981B3B28C91FDD8532137B03EB8A9E5A9F55BEE9C7844716A396D7ECA",
+  "notes": "Phone alerts: alarms can go to your phone through the free ntfy app (Settings \u203a Phone alerts).",
   "released": "2026-12-08"
 }
