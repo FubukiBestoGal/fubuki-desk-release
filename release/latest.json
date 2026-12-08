@@ -1,7 +1,7 @@
 {
-  "version": "0.6.2",
-  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.6.2/FubukiDesk.exe",
-  "sha256": "C23B0F8711F557E7E31029E1F4DA699553B7C439F83190F98B1841FB98C627B3",
-  "notes": "Options picker now highlights only the best deals you can afford: at least 4% under fair, tight spread, three at most.",
+  "version": "0.6.3",
+  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.6.3/FubukiDesk.exe",
+  "sha256": "BD48793C5B7039DAAC8233EB048E489DD0A41A32BE611F011F8E7356D4CD3109",
+  "notes": "Portfolio chart now keeps your zoom and position between live updates, with a Reset view button.",
   "released": "2026-12-08"
 }
