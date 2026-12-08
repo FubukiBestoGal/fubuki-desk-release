@@ -1,7 +1,7 @@
 {
-  "version": "0.3.7",
-  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.3.7/FubukiDesk.exe",
-  "sha256": "EAE7C57AA0AE8897D7387308F5403EAAF5FE1A2FF9726C5783E0488C64ABFE0E",
-  "notes": "Plan bar in profit/loss dollars, account chart spike fix, today's close after hours, and fully synced price/RSI/MACD charts.",
+  "version": "0.3.8",
+  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.3.8/FubukiDesk.exe",
+  "sha256": "CF169BC6D58C6A06BA778CE9F21BF6B545FDC4AFF1C587E37CDDB53D1580C302",
+  "notes": "The chart heading always reads Return; the After-hours estimate tag beside the value covers it.",
   "released": "2026-12-07"
 }
