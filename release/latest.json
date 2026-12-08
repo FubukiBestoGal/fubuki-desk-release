@@ -1,7 +1,7 @@
 {
-  "version": "0.3.5",
-  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.3.5/FubukiDesk.exe",
-  "sha256": "6FFFA317AF20FE41618E8FCC0F98C11BA5AB99E07AF968F8C245418B5817FB3C",
-  "notes": "Plan status bar on each position, a Today column, an alerts bell, and chart polish.",
+  "version": "0.3.6",
+  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.3.6/FubukiDesk.exe",
+  "sha256": "6235948C97547021FF5098DAAFC45FD32DA221719B8CA3117739BA40B53DDE7C",
+  "notes": "Ticker, Options and Orders polish; an after-hours accuracy check in Settings; clearer messages and automatic recovery when the connection drops.",
   "released": "2026-12-07"
 }
