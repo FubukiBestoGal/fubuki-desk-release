@@ -1,7 +1,7 @@
 {
-  "version": "0.7.3",
-  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.7.3/FubukiDesk.exe",
-  "sha256": "183CAEC63A8B5FC6FAD14FBDCDEA3BF0C20A899DBF169A47860665C97C7F46EB",
-  "notes": "1D chart now shows yesterday's session too, rebuilt from your trades and real option prices, and the page uses more of your screen.",
+  "version": "0.7.4",
+  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.7.4/FubukiDesk.exe",
+  "sha256": "583F73F1CE96527E3AD027DB2019264BADF43D5B66337494AD0E5942E732A57E",
+  "notes": "1D chart no longer shows empty space at the start or a straight line across the overnight gap.",
   "released": "2026-12-08"
 }
