@@ -1,7 +1,7 @@
 {
-  "version": "0.8.2",
-  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.8.2/FubukiDesk.exe",
-  "sha256": "B4B859C2596235554543E64F72A4CCB79A3B214F3AD64BCF532A157EC536616E",
-  "notes": "Charts: only the back edge is locked; drag the front toward the middle into open space. RSI/MACD panes line up with the main chart.",
+  "version": "0.8.3",
+  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.8.3/FubukiDesk.exe",
+  "sha256": "8D8EFE07F768FA57A1F4F9E2346FE8C5929A5703AC38D66B0F74D5EB4EB4FB92",
+  "notes": "Position panel: spread note shows per-share and total cost of selling at the bid.",
   "released": "2026-12-08"
 }
