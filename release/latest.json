@@ -1,7 +1,7 @@
 {
-  "version": "0.7.6",
-  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.7.6/FubukiDesk.exe",
-  "sha256": "5BC429FC3C8294BC15BB45E2CF61EF3A96FED940BDB964B56A897391362900C5",
-  "notes": "Taller Portfolio chart and Inbox, bigger text on Portfolio and Watchlist, a full-width plan bar, and every chart stops at the edge of its data.",
+  "version": "0.8.0",
+  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.8.0/FubukiDesk.exe",
+  "sha256": "198556CDD808C9CA99213926DD7281985351A204D8AEACE0BED665D94CF01DFD",
+  "notes": "New advanced chart (design A): hollow candles, one-line values above the chart, RSI and MACD side by side.",
   "released": "2026-12-08"
 }
