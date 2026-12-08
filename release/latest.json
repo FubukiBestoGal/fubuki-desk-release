@@ -1,7 +1,7 @@
 {
-  "version": "0.5.0",
-  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.5.0/FubukiDesk.exe",
-  "sha256": "3B2F5AE6C9FE77146644FA8E39FC1874F9A9EFC595F60FEAC23A2E1E1FB8A3C8",
-  "notes": "Ticker tape on Portfolio: prices, your positions and news scroll under the header. Breaking news shows in red; click it for the full story.",
+  "version": "0.5.1",
+  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.5.1/FubukiDesk.exe",
+  "sha256": "F941DA9ABB2F9120B2DEDADB60D59017BA5193D025B260FA9113DFA2C8ABDF65",
+  "notes": "Fixes the missing line on the Portfolio chart after the desk was left open overnight.",
   "released": "2026-12-08"
 }
