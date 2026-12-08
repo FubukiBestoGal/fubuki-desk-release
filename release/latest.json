@@ -1,7 +1,7 @@
 {
-  "version": "0.7.0",
-  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.7.0/FubukiDesk.exe",
-  "sha256": "4E4C6947BFF4474FC74DD321A6ED676081CC1E2445F4535C904349EFD1A62209",
-  "notes": "New simple ticker view with event dots and news, Portfolio filter tabs and pending orders, watchlist logos, market caps and groups.",
+  "version": "0.7.1",
+  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.7.1/FubukiDesk.exe",
+  "sha256": "AF51BCDD7C94D700723C1704A381F102B1D476869A8D68F8FE5DFBC94A437CD6",
+  "notes": "The desk now uses the full width of big screens, with taller charts on tall windows.",
   "released": "2026-12-08"
 }
