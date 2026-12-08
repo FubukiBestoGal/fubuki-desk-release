@@ -1,7 +1,7 @@
 {
-  "version": "0.3.9",
-  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.3.9/FubukiDesk.exe",
-  "sha256": "C4B4527B2B0241140CBBAE6AAD21DBABD6E94D3EEBBD1D97D4B86EAB753B512A",
-  "notes": "Taller ticker charts, a Public-style legend on the left with all indicator values, and volume bars.",
+  "version": "0.3.10",
+  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.3.10/FubukiDesk.exe",
+  "sha256": "A62382EE3CDA0FBE1402E5321AC109326FCB5D648C661E2274122B8D5E16EE29",
+  "notes": "Charts now include Public's overnight session, and Today's close uses the official 4:00 PM close.",
   "released": "2026-12-07"
 }
