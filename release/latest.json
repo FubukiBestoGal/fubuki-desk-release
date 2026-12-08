@@ -1,7 +1,7 @@
 {
-  "version": "0.8.5",
-  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.8.5/FubukiDesk.exe",
-  "sha256": "1F47394981B3B28C91FDD8532137B03EB8A9E5A9F55BEE9C7844716A396D7ECA",
-  "notes": "Phone alerts: alarms can go to your phone through the free ntfy app (Settings \u203a Phone alerts).",
+  "version": "0.8.6",
+  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.8.6/FubukiDesk.exe",
+  "sha256": "1471E62ABC551CCA2DD87E34312FC0B927F4180106E256662356ED57509B3FFF",
+  "notes": "Security: log no longer can contain keys/account number; updates only from the official release page; Finnhub logos now load.",
   "released": "2026-12-08"
 }
