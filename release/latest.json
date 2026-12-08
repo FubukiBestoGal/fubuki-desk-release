@@ -1,7 +1,7 @@
 {
-  "version": "0.3.6",
-  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.3.6/FubukiDesk.exe",
-  "sha256": "6235948C97547021FF5098DAAFC45FD32DA221719B8CA3117739BA40B53DDE7C",
-  "notes": "Ticker, Options and Orders polish; an after-hours accuracy check in Settings; clearer messages and automatic recovery when the connection drops.",
+  "version": "0.3.7",
+  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.3.7/FubukiDesk.exe",
+  "sha256": "EAE7C57AA0AE8897D7387308F5403EAAF5FE1A2FF9726C5783E0488C64ABFE0E",
+  "notes": "Plan bar in profit/loss dollars, account chart spike fix, today's close after hours, and fully synced price/RSI/MACD charts.",
   "released": "2026-12-07"
 }
