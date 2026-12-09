@@ -1,7 +1,7 @@
 {
-  "version": "0.9.8",
-  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.9.8/FubukiDesk.exe",
-  "sha256": "31A3463991CFAE453998A62A743719CC7063D68CF62FFAB4D4F3ED141499D386",
-  "notes": "Support/resistance now shows on intraday charts, with dashed day levels.",
+  "version": "0.9.9",
+  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.9.9/FubukiDesk.exe",
+  "sha256": "8165DF20E94E2BDF348D35037FBA0136424CC2CE4582DAD879C64E765F93D48C",
+  "notes": "Top Picks IV reacts to move speed; portfolio gaps follow real 10-minute stock moves.",
   "released": "2026-12-09"
 }
