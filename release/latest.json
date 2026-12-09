@@ -1,7 +1,7 @@
 {
-  "version": "0.9.0",
-  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.9.0/FubukiDesk.exe",
-  "sha256": "9AE53881091D0D5236F400E3A556CCE43B7B1314ECCB5CDE5294C0A76D3EF1AB",
-  "notes": "Top Picks: set a target and window; the desk scans every expiration and ranks the 5 best contracts you can afford.",
+  "version": "0.9.1",
+  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.9.1/FubukiDesk.exe",
+  "sha256": "9F960596AC6149DDF8CCC4680E9CDADE597A2C132909B1B85A5CAF5ABDE1EAE3",
+  "notes": "Top Picks: never shows contracts over your account value; best affordable picks only.",
   "released": "2026-12-08"
 }
