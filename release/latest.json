@@ -1,7 +1,7 @@
 {
-  "version": "0.9.6",
-  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.9.6/FubukiDesk.exe",
-  "sha256": "2BCADFE409F882299DC2A403A2B912B6D9EA3C0C3C431F99E56EA263066A388A",
-  "notes": "Advanced chart: support/resistance labels on the left axis.",
+  "version": "0.9.7",
+  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.9.7/FubukiDesk.exe",
+  "sha256": "4BB17BC8434479D428C49B041D26BD5DD6B42225B0E9A14413336169E5ADEE33",
+  "notes": "Portfolio chart: overnight estimate filled in when the PC was off.",
   "released": "2026-12-09"
 }
