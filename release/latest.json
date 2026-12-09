@@ -1,7 +1,7 @@
 {
-  "version": "0.9.7",
-  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.9.7/FubukiDesk.exe",
-  "sha256": "4BB17BC8434479D428C49B041D26BD5DD6B42225B0E9A14413336169E5ADEE33",
-  "notes": "Portfolio chart: overnight estimate filled in when the PC was off.",
+  "version": "0.9.8",
+  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.9.8/FubukiDesk.exe",
+  "sha256": "31A3463991CFAE453998A62A743719CC7063D68CF62FFAB4D4F3ED141499D386",
+  "notes": "Support/resistance now shows on intraday charts, with dashed day levels.",
   "released": "2026-12-09"
 }
