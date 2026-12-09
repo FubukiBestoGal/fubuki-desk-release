@@ -1,7 +1,7 @@
 {
-  "version": "0.8.6",
-  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.8.6/FubukiDesk.exe",
-  "sha256": "1471E62ABC551CCA2DD87E34312FC0B927F4180106E256662356ED57509B3FFF",
-  "notes": "Security: log no longer can contain keys/account number; updates only from the official release page; Finnhub logos now load.",
+  "version": "0.9.0",
+  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.9.0/FubukiDesk.exe",
+  "sha256": "9AE53881091D0D5236F400E3A556CCE43B7B1314ECCB5CDE5294C0A76D3EF1AB",
+  "notes": "Top Picks: set a target and window; the desk scans every expiration and ranks the 5 best contracts you can afford.",
   "released": "2026-12-08"
 }
