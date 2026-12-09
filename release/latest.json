@@ -1,7 +1,7 @@
 {
-  "version": "0.9.3",
-  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.9.3/FubukiDesk.exe",
-  "sha256": "BAFC1A86277F3E3EA58A0AAB79ADB1E0F09D2822176E3338480027DD14AA543E",
-  "notes": "Portfolio chart: fills gaps when the PC was off with values rebuilt from your trades and real option prices.",
+  "version": "0.9.4",
+  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.9.4/FubukiDesk.exe",
+  "sha256": "A4C43DD4FCE9A8E7384456FF2CA8720F78B2E0B4E963BDC74ACACC8971A5C96A",
+  "notes": "Top Picks: IV drifts back toward normal in the profit math, so cheap-IV options rank higher.",
   "released": "2026-12-09"
 }
