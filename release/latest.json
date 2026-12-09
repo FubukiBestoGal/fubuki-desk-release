@@ -1,7 +1,7 @@
 {
-  "version": "0.9.4",
-  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.9.4/FubukiDesk.exe",
-  "sha256": "A4C43DD4FCE9A8E7384456FF2CA8720F78B2E0B4E963BDC74ACACC8971A5C96A",
-  "notes": "Top Picks: IV drifts back toward normal in the profit math, so cheap-IV options rank higher.",
+  "version": "0.9.5",
+  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.9.5/FubukiDesk.exe",
+  "sha256": "FD196B9A95D7894BA40E4CAD6BC9EE0D484DD33DB550AD216F4DC41C67816D02",
+  "notes": "Charts show support/resistance levels; Top Picks offers them as one-tap targets.",
   "released": "2026-12-09"
 }
