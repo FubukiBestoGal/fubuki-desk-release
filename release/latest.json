@@ -1,7 +1,7 @@
 {
-  "version": "0.9.9",
-  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.9.9/FubukiDesk.exe",
-  "sha256": "8165DF20E94E2BDF348D35037FBA0136424CC2CE4582DAD879C64E765F93D48C",
-  "notes": "Top Picks IV reacts to move speed; portfolio gaps follow real 10-minute stock moves.",
+  "version": "0.10.0",
+  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.10.0/FubukiDesk.exe",
+  "sha256": "38E38D03388B8FFB6F30FF1E8ECE90F2F9F80E7E41E8DBBF2DFF1EF79102B342",
+  "notes": "Portfolio 1D chart simulated from real stock moves and each position's Greeks, desk running or not.",
   "released": "2026-12-09"
 }
