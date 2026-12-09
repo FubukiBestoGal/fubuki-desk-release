@@ -1,7 +1,7 @@
 {
-  "version": "0.10.3",
-  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.10.3/FubukiDesk.exe",
-  "sha256": "3036271C28968555C317A18878E274492560E7635E8A187CDC808A37F3D511B2",
-  "notes": "Ticker page: Public-style Your position section at full chart width.",
+  "version": "0.10.4",
+  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.10.4/FubukiDesk.exe",
+  "sha256": "DA1A5E86D18DE8DC465B9AC0B31B618281A6C86E56728F8DED14D879C424DAC8",
+  "notes": "Top Picks: level targets rounded to $0.50; target box accepts any price.",
   "released": "2026-12-09"
 }
