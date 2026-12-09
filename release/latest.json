@@ -1,7 +1,7 @@
 {
-  "version": "0.10.5",
-  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.10.5/FubukiDesk.exe",
-  "sha256": "7CFC9DD4D6505CAA03A1BE8CE7AC6A7E409F76436929F62BC623AF25F67D158C",
-  "notes": "Portfolio 1D: shows whether the simulated chart is in use, or why not.",
+  "version": "0.10.6",
+  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.10.6/FubukiDesk.exe",
+  "sha256": "9E916AC90B78C8BB5F3B6569BA8B3DD0DBD73116803C76AD6474E944155D1A62",
+  "notes": "Portfolio 1D: removed the straight lines across gaps.",
   "released": "2026-12-09"
 }
