@@ -1,7 +1,7 @@
 {
-  "version": "0.9.5",
-  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.9.5/FubukiDesk.exe",
-  "sha256": "FD196B9A95D7894BA40E4CAD6BC9EE0D484DD33DB550AD216F4DC41C67816D02",
-  "notes": "Charts show support/resistance levels; Top Picks offers them as one-tap targets.",
+  "version": "0.9.6",
+  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.9.6/FubukiDesk.exe",
+  "sha256": "2BCADFE409F882299DC2A403A2B912B6D9EA3C0C3C431F99E56EA263066A388A",
+  "notes": "Advanced chart: support/resistance labels on the left axis.",
   "released": "2026-12-09"
 }
