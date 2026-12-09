@@ -1,7 +1,7 @@
 {
-  "version": "0.10.6",
-  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.10.6/FubukiDesk.exe",
-  "sha256": "9E916AC90B78C8BB5F3B6569BA8B3DD0DBD73116803C76AD6474E944155D1A62",
-  "notes": "Portfolio 1D: removed the straight lines across gaps.",
+  "version": "0.10.7",
+  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.10.7/FubukiDesk.exe",
+  "sha256": "6D57DB5C946832EE6A6139D2B73F61DD6BAE08148EC9AFDFC41452BBD85836D4",
+  "notes": "Portfolio 1D: pre-market line now connects to the open.",
   "released": "2026-12-09"
 }
