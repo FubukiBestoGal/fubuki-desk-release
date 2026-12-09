@@ -1,7 +1,7 @@
 {
-  "version": "0.9.1",
-  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.9.1/FubukiDesk.exe",
-  "sha256": "9F960596AC6149DDF8CCC4680E9CDADE597A2C132909B1B85A5CAF5ABDE1EAE3",
-  "notes": "Top Picks: never shows contracts over your account value; best affordable picks only.",
+  "version": "0.9.2",
+  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.9.2/FubukiDesk.exe",
+  "sha256": "09694E734F786F43A257D3C221D84003D0B5846F10DB2DC791F0CE9257730382",
+  "notes": "Top Picks: ranks on profit at your target plus entry price; underpriced picks tagged Good price.",
   "released": "2026-12-08"
 }
