@@ -1,7 +1,7 @@
 {
-  "version": "0.9.2",
-  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.9.2/FubukiDesk.exe",
-  "sha256": "09694E734F786F43A257D3C221D84003D0B5846F10DB2DC791F0CE9257730382",
-  "notes": "Top Picks: ranks on profit at your target plus entry price; underpriced picks tagged Good price.",
-  "released": "2026-12-08"
+  "version": "0.9.3",
+  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.9.3/FubukiDesk.exe",
+  "sha256": "BAFC1A86277F3E3EA58A0AAB79ADB1E0F09D2822176E3338480027DD14AA543E",
+  "notes": "Portfolio chart: fills gaps when the PC was off with values rebuilt from your trades and real option prices.",
+  "released": "2026-12-09"
 }
