@@ -1,7 +1,7 @@
 {
-  "version": "0.10.0",
-  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.10.0/FubukiDesk.exe",
-  "sha256": "38E38D03388B8FFB6F30FF1E8ECE90F2F9F80E7E41E8DBBF2DFF1EF79102B342",
-  "notes": "Portfolio 1D chart simulated from real stock moves and each position's Greeks, desk running or not.",
+  "version": "0.10.1",
+  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.10.1/FubukiDesk.exe",
+  "sha256": "89EAB0D1BAAE543FCE2A9FB8C38E2D49E7A17AE1B51A22125BB4706E66F63D9F",
+  "notes": "Fix: simulated 1D portfolio chart now appears (expired contracts no longer block it).",
   "released": "2026-12-09"
 }
