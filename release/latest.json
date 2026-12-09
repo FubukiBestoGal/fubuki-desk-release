@@ -1,7 +1,7 @@
 {
-  "version": "0.10.9",
-  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.10.9/FubukiDesk.exe",
-  "sha256": "F0445036A15B131133665614A18A0611737A35B6C80E3B929F7861DD54AD8AC2",
-  "notes": "Advanced chart: S/R coloured by strength with gold glow for the strongest; no current-price line.",
+  "version": "0.10.10",
+  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.10.10/FubukiDesk.exe",
+  "sha256": "33BCFB06D7AA986FE08003C6A74745A7D0A1614634EED0C7C6C7573A2528CCEE",
+  "notes": "Advanced chart: Prev close / Today's close labels on the left axis.",
   "released": "2026-12-09"
 }
