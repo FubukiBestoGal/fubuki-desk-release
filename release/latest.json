@@ -1,7 +1,7 @@
 {
-  "version": "0.10.1",
-  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.10.1/FubukiDesk.exe",
-  "sha256": "89EAB0D1BAAE543FCE2A9FB8C38E2D49E7A17AE1B51A22125BB4706E66F63D9F",
-  "notes": "Fix: simulated 1D portfolio chart now appears (expired contracts no longer block it).",
+  "version": "0.10.2",
+  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.10.2/FubukiDesk.exe",
+  "sha256": "F5025AFBA64BEB25C2478D255399464F11EA72F7A706D49AA88F87ACE56F6902",
+  "notes": "Support/resistance only on the advanced chart.",
   "released": "2026-12-09"
 }
