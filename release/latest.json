@@ -1,7 +1,7 @@
 {
-  "version": "0.10.2",
-  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.10.2/FubukiDesk.exe",
-  "sha256": "F5025AFBA64BEB25C2478D255399464F11EA72F7A706D49AA88F87ACE56F6902",
-  "notes": "Support/resistance only on the advanced chart.",
+  "version": "0.10.3",
+  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.10.3/FubukiDesk.exe",
+  "sha256": "3036271C28968555C317A18878E274492560E7635E8A187CDC808A37F3D511B2",
+  "notes": "Ticker page: Public-style Your position section at full chart width.",
   "released": "2026-12-09"
 }
