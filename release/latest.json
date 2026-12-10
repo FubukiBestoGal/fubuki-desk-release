@@ -1,7 +1,7 @@
 {
-  "version": "0.12.1",
-  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.12.1/FubukiDesk.exe",
-  "sha256": "F33A1DFF03031EA55758D43FD49E4972FF085B46BF2FA89258C1C86F05A75B7A",
-  "notes": "News alarms: NVDA now has its own alarm words for today's hearing (hearing, testify, lawmakers, Congress, smuggling, Taiwan, fines and more). Any fresh NVDA headline with one of them sounds the alarm and pushes to your phone.",
+  "version": "0.12.2",
+  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.12.2/FubukiDesk.exe",
+  "sha256": "D725B71B6FB0403700436C1CE9D271B097F219588BB6BE8DF9A49421C7F4D0F6",
+  "notes": "Fix: no more false breaking alarms from stories that only mention your stock in passing (like the Harley-Davidson bankruptcy tagged TSLA). Company news now alarms only when the headline names your stock.",
   "released": "2026-12-10"
 }
