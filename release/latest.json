@@ -1,7 +1,7 @@
 {
-  "version": "0.10.10",
-  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.10.10/FubukiDesk.exe",
-  "sha256": "33BCFB06D7AA986FE08003C6A74745A7D0A1614634EED0C7C6C7573A2528CCEE",
-  "notes": "Advanced chart: Prev close / Today's close labels on the left axis.",
-  "released": "2026-12-09"
+  "version": "0.10.11",
+  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.10.11/FubukiDesk.exe",
+  "sha256": "45C4E2D64A0205D5D5000F8317A65E671A002B683631F0693EDA46035A27FDA9",
+  "notes": "Advanced chart: shorter support/resistance labels (e.g. 5\u00d7 Day, 3\u00d7 Yr).",
+  "released": "2026-12-10"
 }
