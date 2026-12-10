@@ -1,7 +1,7 @@
 {
-  "version": "0.10.11",
-  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.10.11/FubukiDesk.exe",
-  "sha256": "45C4E2D64A0205D5D5000F8317A65E671A002B683631F0693EDA46035A27FDA9",
-  "notes": "Advanced chart: shorter support/resistance labels (e.g. 5\u00d7 Day, 3\u00d7 Yr).",
+  "version": "0.10.12",
+  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.10.12/FubukiDesk.exe",
+  "sha256": "002B0F90533E36C3167B434274E3C92EC080A9FC877F8F1BFB491B09843E88C4",
+  "notes": "Fix: left axis labels and support/resistance lines now move with the chart when you drag or zoom the price scale.",
   "released": "2026-12-10"
 }
