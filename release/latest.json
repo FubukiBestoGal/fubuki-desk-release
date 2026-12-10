@@ -1,7 +1,7 @@
 {
-  "version": "0.14.0",
-  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.14.0/FubukiDesk.exe",
-  "sha256": "A8F40A4A9087A9E10B8C30F915CB99092727ED21E7B18605E7B85E92AF526E86",
-  "notes": "All stocks, stage 4: options like Public. Options Hub with Owned, Explore and Expiration tabs, expandable strikes with Greeks and charts, custom columns; an options section on every stock page; and a contract page with payoff, stats and Greeks.",
+  "version": "0.14.1",
+  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.14.1/FubukiDesk.exe",
+  "sha256": "9FBA557A2C7E2D6FA16D5524ED385E306689BB3413E87F1CC20C5608A6399FC9",
+  "notes": "Options Hub: new Strategies tab. Pick from 17 strategies (spreads, straddles, condors and more), set strikes, see max profit, max loss, breakevens and the payoff chart, and check it with Public as a dry run.",
   "released": "2026-12-10"
 }
