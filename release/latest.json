@@ -1,7 +1,7 @@
 {
-  "version": "0.12.0",
-  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.12.0/FubukiDesk.exe",
-  "sha256": "16859F538511B163F8AD1D9A936821564DD774348E76AF499644287BDCAD7AB4",
-  "notes": "All stocks, stage 2: every stock page now has About, key stats (market cap, P/E, ranges, volume and more), earnings with beat/miss history, analyst outlook and the latest news.",
+  "version": "0.12.1",
+  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.12.1/FubukiDesk.exe",
+  "sha256": "F33A1DFF03031EA55758D43FD49E4972FF085B46BF2FA89258C1C86F05A75B7A",
+  "notes": "News alarms: NVDA now has its own alarm words for today's hearing (hearing, testify, lawmakers, Congress, smuggling, Taiwan, fines and more). Any fresh NVDA headline with one of them sounds the alarm and pushes to your phone.",
   "released": "2026-12-10"
 }
