@@ -1,7 +1,7 @@
 {
-  "version": "0.13.2",
-  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.13.2/FubukiDesk.exe",
-  "sha256": "8312443607DAE5D4B1DDF604CC290DE8068029DB423BAF408705B2D08E1934E2",
-  "notes": "Invest page: logos fill in much faster for the stocks on screen, and more ETF issuers are recognised (Direxion, ProShares, Defiance, T-Rex, GraniteShares and more).",
+  "version": "0.14.0",
+  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.14.0/FubukiDesk.exe",
+  "sha256": "A8F40A4A9087A9E10B8C30F915CB99092727ED21E7B18605E7B85E92AF526E86",
+  "notes": "All stocks, stage 4: options like Public. Options Hub with Owned, Explore and Expiration tabs, expandable strikes with Greeks and charts, custom columns; an options section on every stock page; and a contract page with payoff, stats and Greeks.",
   "released": "2026-12-10"
 }
