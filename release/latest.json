@@ -1,7 +1,7 @@
 {
-  "version": "0.12.3",
-  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.12.3/FubukiDesk.exe",
-  "sha256": "945375CAEC4143E931DABA20CC3ACFCBE185194F41B2D1E61FBBDF79C728C242",
-  "notes": "News tape: source logos (Reuters, Yahoo, CNBC...) instead of the NEWS tag, and how long ago each story was posted.",
+  "version": "0.12.4",
+  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.12.4/FubukiDesk.exe",
+  "sha256": "3AB4AE2E2FCB5E1F2AAFC171919C85E2382A263F0E6B08E4C8F23C8292590C96",
+  "notes": "News tape: source name removed (the logo shows it); the time since posting is now in light grey.",
   "released": "2026-12-10"
 }
