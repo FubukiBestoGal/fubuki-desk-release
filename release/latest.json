@@ -1,7 +1,7 @@
 {
-  "version": "0.12.2",
-  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.12.2/FubukiDesk.exe",
-  "sha256": "D725B71B6FB0403700436C1CE9D271B097F219588BB6BE8DF9A49421C7F4D0F6",
-  "notes": "Fix: no more false breaking alarms from stories that only mention your stock in passing (like the Harley-Davidson bankruptcy tagged TSLA). Company news now alarms only when the headline names your stock.",
+  "version": "0.12.3",
+  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.12.3/FubukiDesk.exe",
+  "sha256": "945375CAEC4143E931DABA20CC3ACFCBE185194F41B2D1E61FBBDF79C728C242",
+  "notes": "News tape: source logos (Reuters, Yahoo, CNBC...) instead of the NEWS tag, and how long ago each story was posted.",
   "released": "2026-12-10"
 }
