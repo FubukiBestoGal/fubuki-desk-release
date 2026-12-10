@@ -1,7 +1,7 @@
 {
-  "version": "0.13.1",
-  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.13.1/FubukiDesk.exe",
-  "sha256": "0F5971AB9A6D15286C193FCEF402CB202E9A74B5D650C84CFEE3ACE9BA1E6806",
-  "notes": "Advanced chart: overlapping labels merge into one. Logos for many more stocks and ETFs (on-screen stocks first; ETFs use their issuer's logo).",
+  "version": "0.13.2",
+  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.13.2/FubukiDesk.exe",
+  "sha256": "8312443607DAE5D4B1DDF604CC290DE8068029DB423BAF408705B2D08E1934E2",
+  "notes": "Invest page: logos fill in much faster for the stocks on screen, and more ETF issuers are recognised (Direxion, ProShares, Defiance, T-Rex, GraniteShares and more).",
   "released": "2026-12-10"
 }
