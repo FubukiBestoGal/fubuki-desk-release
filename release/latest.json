@@ -1,7 +1,7 @@
 {
-  "version": "0.11.1",
-  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.11.1/FubukiDesk.exe",
-  "sha256": "D983401C720C2474552E306FC13D91598BF1143ECFB0BD679D83DC52A6347050",
-  "notes": "Portfolio chart: overnight line connected across gaps, last night rebuilt from real after-hours prices (saved as the desk runs), bad-quote spikes removed, and day labels in Central time.",
+  "version": "0.12.0",
+  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.12.0/FubukiDesk.exe",
+  "sha256": "16859F538511B163F8AD1D9A936821564DD774348E76AF499644287BDCAD7AB4",
+  "notes": "All stocks, stage 2: every stock page now has About, key stats (market cap, P/E, ranges, volume and more), earnings with beat/miss history, analyst outlook and the latest news.",
   "released": "2026-12-10"
 }
