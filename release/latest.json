@@ -1,7 +1,7 @@
 {
-  "version": "0.10.12",
-  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.10.12/FubukiDesk.exe",
-  "sha256": "002B0F90533E36C3167B434274E3C92EC080A9FC877F8F1BFB491B09843E88C4",
-  "notes": "Fix: left axis labels and support/resistance lines now move with the chart when you drag or zoom the price scale.",
+  "version": "0.11.0",
+  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.11.0/FubukiDesk.exe",
+  "sha256": "DABE9E7B309ACE0FED48FC663CF94098069E89004CEF8BF247CBA9C319C21388",
+  "notes": "All stocks, stage 1: search any stock or ETF by company name or ticker (with price, day change and a watchlist star), recent searches, star on ticker and Options pages, switch stocks on the Options page, and the desk opens on the last stock you viewed.",
   "released": "2026-12-10"
 }
