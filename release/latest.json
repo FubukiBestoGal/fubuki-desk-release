@@ -1,7 +1,7 @@
 {
-  "version": "0.12.4",
-  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.12.4/FubukiDesk.exe",
-  "sha256": "3AB4AE2E2FCB5E1F2AAFC171919C85E2382A263F0E6B08E4C8F23C8292590C96",
-  "notes": "News tape: source name removed (the logo shows it); the time since posting is now in light grey.",
+  "version": "0.12.5",
+  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.12.5/FubukiDesk.exe",
+  "sha256": "9850E60BA33DE342FCECD9C4927297CE927662C04CCB8511B925921E7D4BA9B2",
+  "notes": "Fix: breaking news that lands right after the desk starts (like after an update restart) now still sounds the alarm if it's under 10 minutes old.",
   "released": "2026-12-10"
 }
