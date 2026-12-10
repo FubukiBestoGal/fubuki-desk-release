@@ -1,7 +1,7 @@
 {
-  "version": "0.11.0",
-  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.11.0/FubukiDesk.exe",
-  "sha256": "DABE9E7B309ACE0FED48FC663CF94098069E89004CEF8BF247CBA9C319C21388",
-  "notes": "All stocks, stage 1: search any stock or ETF by company name or ticker (with price, day change and a watchlist star), recent searches, star on ticker and Options pages, switch stocks on the Options page, and the desk opens on the last stock you viewed.",
+  "version": "0.11.1",
+  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.11.1/FubukiDesk.exe",
+  "sha256": "D983401C720C2474552E306FC13D91598BF1143ECFB0BD679D83DC52A6347050",
+  "notes": "Portfolio chart: overnight line connected across gaps, last night rebuilt from real after-hours prices (saved as the desk runs), bad-quote spikes removed, and day labels in Central time.",
   "released": "2026-12-10"
 }
