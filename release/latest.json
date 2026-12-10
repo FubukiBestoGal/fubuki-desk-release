@@ -1,7 +1,7 @@
 {
-  "version": "0.13.0",
-  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.13.0/FubukiDesk.exe",
-  "sha256": "D95BCD1D8404D076F92A6CA961E086491C4A1B63A48D5E105C2DA7BE9A1A7BF0",
-  "notes": "All stocks, stage 3: Invest replaces Markets. Explore top gainers, losers, most active, dividend yields and 52-week highs/lows like on Public, with an Options button and watchlist star on every stock.",
+  "version": "0.13.1",
+  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.13.1/FubukiDesk.exe",
+  "sha256": "0F5971AB9A6D15286C193FCEF402CB202E9A74B5D650C84CFEE3ACE9BA1E6806",
+  "notes": "Advanced chart: overlapping labels merge into one. Logos for many more stocks and ETFs (on-screen stocks first; ETFs use their issuer's logo).",
   "released": "2026-12-10"
 }
