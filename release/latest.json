@@ -1,7 +1,7 @@
 {
-  "version": "0.14.1",
-  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.14.1/FubukiDesk.exe",
-  "sha256": "9FBA557A2C7E2D6FA16D5524ED385E306689BB3413E87F1CC20C5608A6399FC9",
-  "notes": "Options Hub: new Strategies tab. Pick from 17 strategies (spreads, straddles, condors and more), set strikes, see max profit, max loss, breakevens and the payoff chart, and check it with Public as a dry run.",
+  "version": "0.14.2",
+  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.14.2/FubukiDesk.exe",
+  "sha256": "489663225BA97B9300F0685F2156351411C05C27DBA2E5311889CA0AD1ADBE7D",
+  "notes": "Portfolio estimate line no longer cuts across the trading day; search logos; much faster Invest page; Strategies builder rework (summary, chance of profit, expected move, hover P/L, spread warnings).",
   "released": "2026-12-10"
 }
