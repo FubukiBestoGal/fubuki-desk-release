@@ -1,7 +1,7 @@
 {
-  "version": "0.14.2",
-  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.14.2/FubukiDesk.exe",
-  "sha256": "489663225BA97B9300F0685F2156351411C05C27DBA2E5311889CA0AD1ADBE7D",
-  "notes": "Portfolio estimate line no longer cuts across the trading day; search logos; much faster Invest page; Strategies builder rework (summary, chance of profit, expected move, hover P/L, spread warnings).",
-  "released": "2026-12-10"
+  "version": "0.14.3",
+  "url": "https://github.com/FubukiBestoGal/fubuki-desk-release/releases/download/v0.14.3/FubukiDesk.exe",
+  "sha256": "1127211D444875190F9446B9AB726B2513984BA00A671578E1579D22A4DDDF37",
+  "notes": "Strategies: expiration picker in the builder header; chart sized to the window.",
+  "released": "2026-12-11"
 }
